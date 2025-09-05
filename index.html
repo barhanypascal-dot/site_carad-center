@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>CARAD — Centre Africain de Recherche et d’Analyse des Données</title>
+  <meta name="description" content="CARAD: recherche, suivi-évaluation, data science, formation. Basé en RDC." />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav">
+      <a class="brand" href="#" aria-label="CARAD logo"><img src="assets/logo-mini.svg" alt="" class="logo"> <span class="brand-text">CARAD</span></a>
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="#apropos" data-fr="À propos" data-en="About">À propos</a>
+        <a href="#services" data-fr="Services" data-en="Services">Services</a>
+        <a href="#equipe" data-fr="Équipe" data-en="Team">Équipe</a>
+        <a href="#references" data-fr="Références" data-en="References">Références</a>
+        <a href="#contact" data-fr="Contact" data-en="Contact">Contact</a>
+      </nav>
+      <div class="controls">
+        <div class="lang-switch" role="tablist" aria-label="Lang switch">
+          <button class="lang active" data-lang="fr">FR</button>
+          <button class="lang" data-lang="en">EN</button>
+        </div>
+        <button class="cta-sm" id="cta-quote" data-fr="Demander un devis" data-en="Request quote">Demander un devis</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <h1 data-fr="Centre Africain de Recherche et d’Analyse des Données"
+              data-en="African Centre for Research & Data Analysis">Centre Africain de Recherche et d’Analyse des Données</h1>
+          <p class="lead" data-fr="Partenaire stratégique des ONG, institutions et agences pour la décision fondée sur la donnée."
+                         data-en="Strategic partner for NGOs, institutions and agencies to make data-driven decisions.">Partenaire stratégique des ONG, institutions et agences pour la décision fondée sur la donnée.</p>
+          <div class="hero-ctas">
+            <a class="btn primary" href="#contact" data-fr="Contactez-nous" data-en="Contact us">Contactez-nous</a>
+            <a class="btn ghost" href="#services" data-fr="Découvrir nos services" data-en="Explore services">Découvrir nos services</a>
+          </div>
+        </div>
+        <div class="hero-art">
+          <img src="assets/hero-illustration.svg" alt="" />
+        </div>
+      </div>
+      <div class="mission-banner" aria-hidden="true">
+        <div class="container mission-grid">
+          <div class="mission">
+            <strong data-fr="Mission" data-en="Mission">Mission</strong>
+            <p data-fr="Améliorer la prise de décision en Afrique grâce à la recherche appliquée et l’analyse de données."
+               data-en="Improve decision-making in Africa through applied research and data analysis.">Améliorer la prise de décision en Afrique grâce à la recherche appliquée et l’analyse de données.</p>
+          </div>
+          <div class="stat">
+            <strong>+9</strong>
+            <span data-fr="Années d'expérience" data-en="Years experience">Années d'expérience</span>
+          </div>
+          <div class="stat">
+            <strong>100+</strong>
+            <span data-fr="Missions réalisées" data-en="Projects delivered">Missions réalisées</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="services" class="section alt">
+      <div class="container">
+        <h2 data-fr="Nos services" data-en="Our services">Nos services</h2>
+        <p class="muted" data-fr="Une offre complète pour accompagner vos projets de la conception à la capitalisation."
+                          data-en="A full offer to support your projects from design to capitalization.">Une offre complète pour accompagner vos projets de la conception à la capitalisation.</p>
+
+        <div class="cards grid-3">
+          <article class="card service">
+            <div class="icon">🔎</div>
+            <h3 data-fr="Recherche & Études" data-en="Research & Studies">Recherche & Études</h3>
+            <p data-fr="Enquêtes quantitatives & qualitatives, évaluations de besoins, études sectorielles."
+               data-en="Quantitative & qualitative surveys, needs assessments, sector studies.">Enquêtes quantitatives & qualitatives, évaluations de besoins, études sectorielles.</p>
+          </article>
+
+          <article class="card service">
+            <div class="icon">📊</div>
+            <h3 data-fr="Suivi & Évaluation (MEAL)" data-en="Monitoring & Evaluation (MEAL)">Suivi & Évaluation (MEAL)</h3>
+            <p data-fr="Conception d'indicateurs, lignes de base, évaluations intermédiaires et finales."
+               data-en="Indicator design, baselines, mid-term and final evaluations.">Conception d'indicateurs, lignes de base, évaluations intermédiaires et finales.</p>
+          </article>
+
+          <article class="card service">
+            <div class="icon">🧮</div>
+            <h3 data-fr="Analyse des données" data-en="Data Analysis">Analyse des données</h3>
+            <p data-fr="Nettoyage, analyses statistiques, visualisations et tableaux de bord (Power BI, R, Python)."
+               data-en="Cleaning, statistical analysis, visualizations and dashboards (Power BI, R, Python).">Nettoyage, analyses statistiques, visualisations et tableaux de bord (Power BI, R, Python).</p>
+          </article>
+
+          <article class="card service">
+            <div class="icon">🛰️</div>
+            <h3 data-fr="Data & Innovation" data-en="Data & Innovation">Data & Innovation</h3>
+            <p data-fr="Collecte mobile (Kobo), SIG (QGIS), pipelines et automatisation."
+               data-en="Mobile data collection (Kobo), GIS (QGIS), pipelines and automation.">Collecte mobile (Kobo), SIG (QGIS), pipelines et automatisation.</p>
+          </article>
+
+          <article class="card service">
+            <div class="icon">🎓</div>
+            <h3 data-fr="Formation & Conseil" data-en="Training & Advisory">Formation & Conseil</h3>
+            <p data-fr="Ateliers pratiques : Power BI, R, Python, MEAL et collecte mobile."
+               data-en="Hands-on workshops: Power BI, R, Python, MEAL and mobile data collection.">Ateliers pratiques : Power BI, R, Python, MEAL et collecte mobile.</p>
+          </article>
+
+          <article class="card service">
+            <div class="icon">📚</div>
+            <h3 data-fr="Capitalisation" data-en="Knowledge & Learning">Capitalisation</h3>
+            <p data-fr="Documentation des leçons apprises, diffusion et redevabilité."
+               data-en="Documenting lessons learned, dissemination and accountability.">Documentation des leçons apprises, diffusion et redevabilité.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="equipe" class="section">
+      <div class="container">
+        <h2 data-fr="Notre équipe" data-en="Our team">Notre équipe</h2>
+        <p class="muted" data-fr="Des experts pluridisciplinaires avec une expérience terrain importante."
+                          data-en="Multidisciplinary experts with extensive field experience.">Des experts pluridisciplinaires avec une expérience terrain importante.</p>
+
+        <div class="grid-3 team-grid">
+          <article class="card team">
+            <img class="avatar" src="assets/team-pascal.svg" alt="Pascal Mufungizi">
+            <h3>Pascal Mufungizi</h3>
+            <p class="role" data-fr="Directeur général" data-en="General Director">Directeur général</p>
+            <p class="contact"><a href="mailto:barhanypascal@gmail.com">barhanypascal@gmail.com</a> · <a href="tel:+243853823302">+243 853 823 302</a></p>
+          </article>
+
+          <article class="card team">
+            <img class="avatar" src="assets/team-2.svg" alt="Expert 2">
+            <h3>Dr. A. Candidate</h3>
+            <p class="role" data-fr="Chef de recherche" data-en="Head of Research">Chef de recherche</p>
+            <p class="contact"><a href="mailto:research@carad.org">research@carad.org</a></p>
+          </article>
+
+          <article class="card team">
+            <img class="avatar" src="assets/team-3.svg" alt="Expert 3">
+            <h3>Mme. B. Candidate</h3>
+            <p class="role" data-fr="Responsable MEAL" data-en="MEAL Lead">Responsable MEAL</p>
+            <p class="contact"><a href="mailto:meal@carad.org">meal@carad.org</a></p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="references" class="section alt">
+      <div class="container">
+        <h2 data-fr="Nos références" data-en="Our references">Nos références</h2>
+        <p class="muted" data-fr="Organisations et partenaires avec lesquels nous avons travaillé." data-en="Organizations and partners we have worked with.">Organisations et partenaires avec lesquels nous avons travaillé.</p>
+
+        <div class="logo-strip" aria-hidden="true">
+          <div class="logos">
+            <img src="assets/client1.svg" alt="Client 1">
+            <img src="assets/client2.svg" alt="Client 2">
+            <img src="assets/client3.svg" alt="Client 3">
+            <img src="assets/client4.svg" alt="Client 4">
+            <img src="assets/client5.svg" alt="Client 5">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <div class="container grid-2 contact-grid">
+        <div>
+          <h2 data-fr="Contactez-nous" data-en="Get in touch">Contactez-nous</h2>
+          <p class="muted"><strong>Adresse:</strong> Bukavu, Sud‑Kivu, RDC</p>
+          <p><strong>Email :</strong> <a href="mailto:caradcenter@gmail.com">caradcenter@gmail.com</a></p>
+          <p><strong>Téléphone :</strong> <a href="tel:+243853823302">+243 853 823 302</a></p>
+          <div class="partners">
+            <h4 data-fr="Partenaires" data-en="Partners">Partenaires</h4>
+            <div class="partner-logos">
+              <img src="assets/client1.svg" alt="partner">
+              <img src="assets/client2.svg" alt="partner">
+            </div>
+          </div>
+        </div>
+        <form class="card contact-form" name="contact" method="POST" data-netlify="true">
+          <h3 data-fr="Envoyez-nous un message" data-en="Send us a message">Envoyez-nous un message</h3>
+          <input name="name" type="text" placeholder="Votre nom" required>
+          <input name="email" type="email" placeholder="Votre email" required>
+          <input name="subject" type="text" placeholder="Objet (ex: demande de devis)">
+          <textarea name="message" rows="6" placeholder="Votre message" required></textarea>
+          <div class="form-row">
+            <button class="btn primary" type="submit" data-fr="Envoyer" data-en="Send">Envoyer</button>
+            <button class="btn ghost" type="reset" data-fr="Effacer" data-en="Clear">Effacer</button>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="brand-sm"><img src="assets/logo-mini.svg" alt="" class="logo"> <span>CARAD</span></div>
+      <div class="foot-links">
+        <a href="#apropos" data-fr="Politique de confidentialité" data-en="Privacy">Politique de confidentialité</a>
+        <span>·</span>
+        <span>© 2025 CARAD</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
